@@ -1,2 +1,2 @@
-node_modules
-.env
+./cloud-functions/api/node_modules
+./cloud-functions/api/env
