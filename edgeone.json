@@ -1,0 +1,5 @@
+{
+  "cloudFunctions": {
+    "runtime": "nodejs22"
+  }
+}
